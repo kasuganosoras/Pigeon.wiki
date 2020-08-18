@@ -10,7 +10,7 @@
 
 > __安装完后数据库里没有数据表__
 
-请尝试手动运行 SQL 安装：https://pigeon.ssr.wine/install-sql.html
+请尝试手动运行 SQL 安装：https://tql.ink/install-sql.html
 
 执行上面的 SQL 之后，再自己注册个账号就可以了，注册完后手动修改数据库 users > 你的用户名 > permission 为 `root`。
 

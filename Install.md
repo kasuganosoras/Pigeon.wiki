@@ -51,5 +51,5 @@ Windows 下可能在运行最后一步的 `php install.php` 时会出现 php 不
 1. 通过任意途径下载源码内容（git clone 或者直接 [Download Zip](https://github.com/kasuganosoras/Pigeon/archive/master.zip)）
 2. 将 Pigeon 源码复制到你的网站目录
 3. 打开你的数据库管理软件，新建一个数据库，名字随意
-4. 在数据库中运行这个 SQL 脚本：https://pigeon.ssr.wine/install-sql.html
+4. 在数据库中运行这个 SQL 脚本：https://tql.ink/install-sql.html
 5. 将 `pigeon/config-template.php` 复制一份到 `pigeon/config.php` 然后手动修改它
